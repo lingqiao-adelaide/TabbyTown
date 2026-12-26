@@ -1,0 +1,10 @@
+{
+  "structures": [
+    {"id": "far-1-roof", "type": "roof", "area": [74.98, 4.12, 83.02, 11.88], "base": 5.8, "height": 2.4, "ridge": "x", "material": "roof.clay", "gableMaterial": "plaster.blue"},
+    {"id": "far-2-roof", "type": "roof", "area": [75.48, 33.12, 84.52, 40.88], "base": 5.8, "height": 2.4, "ridge": "x", "material": "roof.slate", "gableMaterial": "brick.brown"}
+  ],
+  "objects": [
+    {"id": "far-1", "prefab": "house.blue", "position": [79, 0, 8], "rotation": 180},
+    {"id": "far-2", "prefab": "house.brown", "position": [80, 0, 37]}
+  ]
+}

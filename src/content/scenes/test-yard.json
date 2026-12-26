@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "name": "Test yard",
+  "environment": { "sky": "clear", "startHour": 15 },
+  "structures": [
+    { "id": "grass", "type": "slab", "area": [-20, -20, 34, 32], "top": 0, "material": "grass" },
+    { "id": "patio", "type": "slab", "area": [5, 8, 9, 11], "top": 0.06, "thickness": 0.1, "material": "stone" },
+    { "id": "fence-n", "type": "wall", "from": [0, 0], "to": [14, 0], "height": 1.5, "thickness": 0.14, "material": "wood.fence" },
+    { "id": "fence-w", "type": "wall", "from": [0, 0], "to": [0, 12], "height": 1.5, "thickness": 0.14, "material": "wood.fence" },
+    { "id": "fence-e", "type": "wall", "from": [14, 0], "to": [14, 12], "height": 1.5, "thickness": 0.14, "material": "wood.fence" },
+    {
+      "id": "fence-s", "type": "wall", "from": [0, 12], "to": [14, 12], "height": 1.5, "thickness": 0.14, "material": "wood.fence",
+      "openings": [{ "type": "doorway", "at": 7, "width": 1.2, "height": 1.5 }]
+    }
+  ],
+  "objects": [
+    { "id": "crate-a", "prefab": "crate.large", "position": [0.6, 0, 4] },
+    { "id": "crate-b", "prefab": "crate.small", "position": [1.4, 0, 4] },
+    { "id": "bench", "prefab": "table.dining", "position": [7, 0.06, 9] },
+    { "id": "yarn", "prefab": "ball.yarn", "position": [8, 0, 5] },
+    { "id": "box", "prefab": "box.cardboard", "position": [5, 0, 5] }
+  ],
+  "zones": [{ "id": "yard", "type": "outdoor", "area": [-20, -20, 34, 32] }],
+  "markers": [{ "type": "catSpawn", "position": [7, 0, 7], "rotation": 180 }]
+}

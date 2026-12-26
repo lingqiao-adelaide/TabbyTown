@@ -1,0 +1,30 @@
+{
+  "structures": [
+    {"id": "bakery-roof", "type": "roof", "area": [17.98, 28.720000000000002, 26.02, 37.480000000000004], "base": 6.4, "height": 2.4, "ridge": "x", "material": "roof.slate", "gableMaterial": "brick.pale"},
+    {"id": "books-roof", "type": "roof", "area": [9.98, 28.720000000000002, 18.02, 37.480000000000004], "base": 9.2, "height": 2.4, "ridge": "x", "material": "roof.clay", "gableMaterial": "brick.red"},
+    {"id": "flowers-roof", "type": "roof", "area": [1.98, 28.720000000000002, 10.02, 37.480000000000004], "base": 6.4, "height": 2.4, "ridge": "x", "material": "roof.slate", "gableMaterial": "plaster.ochre"},
+    {"id": "clinic-roof", "type": "roof", "area": [18.62, 37.48, 26.38, 45.52], "base": 6.4, "height": 2.4, "ridge": "z", "material": "roof.slate", "gableMaterial": "plaster.rose"},
+    {"id": "edge-20", "type": "hedge", "from": [25.8, 45.8], "to": [28, 45.8], "height": 2.6, "thickness": 0.7}
+  ],
+  "objects": [
+    {"id": "bakery", "prefab": "shop.bakery", "position": [22, 0, 33.1]},
+    {"id": "bakery-chimney", "prefab": "chimney", "position": [24.4, 7.7, 33.1]},
+    {"id": "books", "prefab": "shop.books", "position": [14, 0, 33.1]},
+    {"id": "books-chimney", "prefab": "chimney", "position": [16.4, 10.5, 33.1]},
+    {"id": "flowers", "prefab": "shop.flowers", "position": [6, 0, 33.1]},
+    {"id": "flowers-chimney", "prefab": "chimney", "position": [8.4, 7.7, 33.1]},
+    {"id": "clinic", "prefab": "shop.clinic", "position": [22.5, 0, 41.5], "rotation": -90},
+    {"id": "clinic-chimney", "prefab": "chimney", "position": [22.5, 7.7, 43.9], "rotation": 90},
+    {"id": "shed-3", "prefab": "shed", "position": [10, 0, 44.6]},
+    {"id": "town-plant-57", "prefab": "fern.large", "position": [5, -0.01, 44.8], "rotation": 152},
+    {"id": "town-plant-58", "prefab": "shrub.wild", "position": [14, -0.01, 44.6], "rotation": 219},
+    {"id": "town-plant-59", "prefab": "fern.large", "position": [17.6, -0.01, 40], "rotation": 286},
+    {"id": "flower-stand-1", "prefab": "flower-stand", "position": [4.0, 0, 28.62], "rotation": 180},
+    {"id": "flower-stand-2", "prefab": "flower-stand", "position": [8.4, 0, 28.62], "rotation": 180},
+    {"id": "bench-books", "prefab": "bench.park", "position": [10.44, 0, 28.72], "rotation": 180},
+    {"id": "find-4", "prefab": "bookmark", "position": [12.4, 0.02, 28.2], "rotation": 159},
+    {"id": "find-16", "prefab": "sock", "position": [7.4, 0.02, 42.6], "rotation": 75},
+    {"id": "clinic-flap-1", "prefab": "flap.door", "position": [26.1, 0.03, 41.5], "rotation": -90},
+    {"id": "clinic-sign", "prefab": "sign.clinic", "position": [26.05, 3.75, 43.9], "rotation": -90}
+  ]
+}

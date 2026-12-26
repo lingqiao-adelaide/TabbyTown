@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "name": "Test room",
+  "environment": { "sky": "clear", "startHour": 10.5 },
+  "structures": [
+    { "id": "ground", "type": "slab", "area": [-20, -20, 30, 28], "top": -0.05, "material": "grass" },
+    { "id": "floor", "type": "slab", "area": [0, 0, 10, 8], "top": 0, "material": "floor.oak" },
+    { "id": "ceiling", "type": "slab", "area": [-0.1, -0.1, 10.1, 8.1], "top": 2.8, "thickness": 0.1, "material": "plaster.white" },
+    { "id": "wall-north", "type": "wall", "from": [0, 0], "to": [10, 0], "height": 2.7, "material": "plaster.sage" },
+    { "id": "wall-west", "type": "wall", "from": [0, 0], "to": [0, 8], "height": 2.7, "material": "plaster.white" },
+    {
+      "id": "wall-east", "type": "wall", "from": [10, 0], "to": [10, 8], "height": 2.7, "material": "plaster.white",
+      "openings": [{ "type": "window", "at": 6.4, "width": 1.4, "height": 1.3, "sill": 0.9 }]
+    },
+    {
+      "id": "wall-south", "type": "wall", "from": [0, 8], "to": [10, 8], "height": 2.7, "material": "plaster.white",
+      "openings": [
+        { "type": "window", "at": 2.2, "width": 2, "height": 1.7, "sill": 0.6 },
+        { "type": "window", "at": 5.2, "width": 2, "height": 1.7, "sill": 0.6 }
+      ]
+    },
+    {
+      "id": "partition-side", "type": "wall", "from": [7, 4.6], "to": [7, 8], "height": 2.7, "material": "plaster.white",
+      "openings": [{ "type": "doorway", "at": 1.2, "width": 1, "height": 2.1 }]
+    },
+    {
+      "id": "partition-back", "type": "wall", "from": [7, 4.6], "to": [10, 4.6], "height": 2.7, "material": "plaster.white",
+      "openings": [{ "type": "catflap", "at": 1.5, "width": 0.34, "height": 0.38 }]
+    }
+  ],
+  "objects": [
+    { "id": "counter", "prefab": "counter.kitchen", "position": [2, 0, 0.4] },
+    { "id": "fridge", "prefab": "fridge", "position": [3.4, 0, 0.42] },
+    { "id": "sofa", "prefab": "sofa.two-seat", "position": [0.65, 0, 4.4], "rotation": 90 },
+    { "id": "rug", "prefab": "rug.round", "position": [2.6, 0, 4.4] },
+    { "id": "table", "prefab": "table.dining", "position": [6, 0, 2.4] },
+    { "id": "chair-1", "prefab": "chair.dining", "position": [5.6, 0, 1.7] },
+    { "id": "chair-2", "prefab": "chair.dining", "position": [6.4, 0, 3.1], "rotation": 180 },
+    { "id": "shelf-1", "prefab": "shelf.wall", "position": [9.78, 0.7, 3.2], "rotation": 90 },
+    { "id": "shelf-2", "prefab": "shelf.wall", "position": [9.78, 1.2, 2.2], "rotation": 90 },
+    { "id": "shelf-3", "prefab": "shelf.wall", "position": [9.78, 1.7, 1.2], "rotation": 90 },
+    { "id": "step-1", "prefab": "block.step", "position": [2, 0, 6.8] },
+    { "id": "step-2a", "prefab": "block.step", "position": [2, 0, 7.2] },
+    { "id": "step-2b", "prefab": "block.step", "position": [2, 0.1, 7.2] },
+    { "id": "crate-1", "prefab": "crate.small", "position": [8.4, 0, 0.5] },
+    { "id": "crate-2", "prefab": "crate.large", "position": [6.4, 0, 7.4] },
+    { "id": "cup-1", "prefab": "cup", "position": [5.8, 0.74, 2.3] },
+    { "id": "cup-2", "prefab": "cup", "position": [6.3, 0.74, 2.6] },
+    { "id": "cup-3", "prefab": "cup", "position": [1.6, 0.9, 0.5] },
+    { "id": "yarn", "prefab": "ball.yarn", "position": [3.2, 0, 4.2] },
+    { "id": "box-1", "prefab": "box.cardboard", "position": [8.6, 0, 7.2] },
+    { "id": "box-2", "prefab": "box.cardboard", "position": [8.6, 0.24, 7.2], "rotation": 20 }
+  ],
+  "zones": [
+    { "id": "main", "type": "indoor", "area": [0, 0, 10, 8] },
+    { "id": "nook", "type": "tight", "area": [7, 4.6, 10, 8] }
+  ],
+  "markers": [{ "type": "catSpawn", "position": [4.4, 0, 5.4], "rotation": 180 }]
+}

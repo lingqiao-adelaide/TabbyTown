@@ -1,0 +1,6 @@
+node_modules
+dist
+dist-server
+saves
+.git
+.DS_Store

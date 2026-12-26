@@ -1,0 +1,8 @@
+{
+  "structures": [
+    {"id": "far-4-roof", "type": "roof", "area": [35.62, -36.02, 43.38, -27.98], "base": 5.8, "height": 2.4, "ridge": "z", "material": "roof.clay", "gableMaterial": "plaster.rose"}
+  ],
+  "objects": [
+    {"id": "far-4", "prefab": "house.rose", "position": [39.5, 0, -32], "rotation": 90}
+  ]
+}

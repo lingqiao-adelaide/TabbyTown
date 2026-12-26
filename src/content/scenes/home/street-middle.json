@@ -1,0 +1,35 @@
+{
+  "structures": [
+
+  ],
+  "objects": [
+    {"id": "mouse-3", "prefab": "toy-mouse", "position": [11.6, 0.02, 18.4], "rotation": 10},
+    {"id": "bin-1", "prefab": "bin.metal", "position": [4.6, 0, 19.6], "rotation": 90},
+    {"id": "bin-2", "prefab": "bin.metal", "position": [10.4, 0, 19.6], "rotation": 80},
+    {"id": "hydrant", "prefab": "hydrant", "position": [13.2, 0, 19.6], "rotation": 180},
+    {"id": "lamp-1", "prefab": "lamp.street", "position": [2.2, 0, 19.6]},
+    {"id": "lamp-3", "prefab": "lamp.street", "position": [9.5, 0, 27.4]},
+    {"id": "lamp-4", "prefab": "lamp.street", "position": [-16, 0, 27.4]},
+    {"id": "lamp-5", "prefab": "lamp.street", "position": [-29.5, 0, 19.6]},
+    {"id": "car-1", "prefab": "car.covered", "position": [-1.5, -0.12, 20.95], "rotation": 90},
+    {"id": "car-2", "prefab": "car.covered", "position": [14, -0.12, 26.05], "rotation": -90},
+    {"id": "car-3", "prefab": "car.covered", "position": [-24, -0.12, 26.05], "rotation": -90},
+    {"id": "street-tree-1", "prefab": "tree.street", "position": [-36, 0, 19.45], "rotation": 20},
+    {"id": "tree-pit-1", "prefab": "tree.pit", "position": [-36, 0, 19.45]},
+    {"id": "street-tree-2", "prefab": "tree.street", "position": [-21.5, 0, 19.45], "rotation": 140},
+    {"id": "tree-pit-2", "prefab": "tree.pit", "position": [-21.5, 0, 19.45]},
+    {"id": "street-tree-3", "prefab": "tree.street", "position": [-9.5, 0, 19.45], "rotation": 260},
+    {"id": "tree-pit-3", "prefab": "tree.pit", "position": [-9.5, 0, 19.45]},
+    {"id": "street-tree-4", "prefab": "tree.street", "position": [5.6, 0, 19.45], "rotation": 80},
+    {"id": "tree-pit-4", "prefab": "tree.pit", "position": [5.6, 0, 19.45]},
+    {"id": "street-tree-5", "prefab": "tree.street", "position": [-25.5, 0, 27.6], "rotation": 200},
+    {"id": "tree-pit-5", "prefab": "tree.pit", "position": [-25.5, 0, 27.6]},
+    {"id": "street-tree-6", "prefab": "tree.street", "position": [-9, 0, 27.6], "rotation": 310},
+    {"id": "tree-pit-6", "prefab": "tree.pit", "position": [-9, 0, 27.6]},
+    {"id": "dashes-1", "prefab": "road.dashes", "position": [-36, -0.12, 23.5]},
+    {"id": "dashes-2", "prefab": "road.dashes", "position": [-20, -0.12, 23.5]},
+    {"id": "dashes-3", "prefab": "road.dashes", "position": [-4, -0.12, 23.5]},
+    {"id": "dashes-4", "prefab": "road.dashes", "position": [12, -0.12, 23.5]},
+    {"id": "plate-brick", "prefab": "home.plate", "position": [7.2, 0, 18.12]}
+  ]
+}

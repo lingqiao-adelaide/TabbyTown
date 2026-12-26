@@ -1,0 +1,31 @@
+{
+  "structures": [
+    {"id": "pavement-west-es", "type": "slab", "area": [-82, 29, -80, 46], "top": 0, "thickness": 0.3, "material": "stone"},
+    {"id": "pavement-west-ws", "type": "slab", "area": [-90, 29, -88, 46], "top": 0, "thickness": 0.3, "material": "stone"},
+    {"id": "mitten-s1-roof", "type": "roof", "area": [-75.02, 33.12, -66.98, 40.88], "base": 5.8, "height": 2.4, "ridge": "x", "material": "roof.slate", "gableMaterial": "plaster.rose"},
+    {"id": "edge-west-18", "type": "hedge", "from": [-90.3, 35], "to": [-90.3, 45.8], "height": 2.6, "thickness": 0.7},
+    {"id": "edge-west-19", "type": "hedge", "from": [-90.3, 45.8], "to": [-88, 45.8], "height": 2.6, "thickness": 0.7},
+    {"id": "edge-west-20", "type": "hedge", "from": [-82, 45.8], "to": [-79.7, 45.8], "height": 2.6, "thickness": 0.7},
+    {"id": "edge-west-21", "type": "hedge", "from": [-79.7, 35], "to": [-79.7, 45.8], "height": 2.6, "thickness": 0.7},
+    {"id": "edge-west-22", "type": "hedge", "from": [-79.7, 35], "to": [-74.9, 35], "height": 2.6, "thickness": 0.7},
+    {"id": "edge-west-23", "type": "hedge", "from": [-67.1, 35], "to": [-62.3, 35], "height": 2.6, "thickness": 0.7},
+    {"id": "garden-wall-west-1a", "type": "wall", "from": [-79.8, 29.2], "to": [-72.89999999999999, 29.2], "height": 0.62, "material": "brick.pale", "thickness": 0.24},
+    {"id": "garden-wall-west-1b", "type": "wall", "from": [-71.7, 29.2], "to": [-62.3, 29.2], "height": 0.62, "material": "brick.pale", "thickness": 0.24},
+    {"id": "garden-path-west-1", "type": "slab", "area": [-72.85, 29.1, -71.75, 33], "top": 0.02, "thickness": 0.1, "material": "paving"},
+    {"id": "grass-west-south", "type": "grass", "area": [-79.2, 29.5, -62.4, 33.3], "top": 0, "density": 55, "height": 0.05, "holes": []}
+  ],
+  "objects": [
+    {"id": "road-end-ms", "prefab": "lane.grid", "position": [-85, -0.12, 45.6]},
+    {"id": "mitten-s1", "prefab": "house.rose", "position": [-71, 0, 37]},
+    {"id": "mitten-s1-chimney", "prefab": "chimney", "position": [-68.6, 7.1, 37]},
+    {"id": "gate-west-1", "prefab": "garden.gate", "position": [-72.88, 0, 29.2], "rotation": -100},
+    {"id": "lamp-west-10", "prefab": "lamp.street", "position": [-81.6, 0, 38]},
+    {"id": "lane-dashes-west-3", "prefab": "road.dashes", "position": [-85, -0.12, 38], "rotation": 90},
+    {"id": "bollard-west-3", "prefab": "bollard", "position": [-81.6, 0, 28.4]},
+    {"id": "bollard-west-4", "prefab": "bollard", "position": [-88.4, 0, 28.4]},
+    {"id": "west-plant-7", "prefab": "periwinkle", "position": [-78, -0.01, 30.2], "rotation": 42},
+    {"id": "west-plant-8", "prefab": "flowers.tall", "position": [-75, -0.01, 30.1], "rotation": 109},
+    {"id": "west-plant-9", "prefab": "fern.large", "position": [-69, -0.01, 30.2], "rotation": 176},
+    {"id": "west-plant-10", "prefab": "shrub.wild", "position": [-65, -0.01, 30.1], "rotation": 243}
+  ]
+}

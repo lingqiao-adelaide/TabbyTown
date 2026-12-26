@@ -1,0 +1,33 @@
+{
+  "structures": [
+    {"id": "green-s1-roof", "type": "roof", "area": [-100.02, 33.12, -91.98, 40.88], "base": 5.8, "height": 2.4, "ridge": "x", "material": "roof.clay", "gableMaterial": "plaster.blue"},
+    {"id": "green-s2-roof", "type": "roof", "area": [-111.52, 33.12, -102.48, 40.88], "base": 5.8, "height": 2.4, "ridge": "x", "material": "roof.slate", "gableMaterial": "brick.brown"},
+    {"id": "edge-west-14", "type": "hedge", "from": [-117.8, 27], "to": [-117.8, 35], "height": 2.6, "thickness": 0.7},
+    {"id": "edge-west-15", "type": "hedge", "from": [-117.8, 35], "to": [-111.4, 35], "height": 2.6, "thickness": 0.7},
+    {"id": "edge-west-16", "type": "hedge", "from": [-102.6, 35], "to": [-99.9, 35], "height": 2.6, "thickness": 0.7},
+    {"id": "edge-west-17", "type": "hedge", "from": [-92.1, 35], "to": [-90.3, 35], "height": 2.6, "thickness": 0.7},
+    {"id": "garden-wall-west-2a", "type": "wall", "from": [-101.2, 29.2], "to": [-97.89999999999999, 29.2], "height": 0.62, "material": "brick.pale", "thickness": 0.24},
+    {"id": "garden-wall-west-2b", "type": "wall", "from": [-96.7, 29.2], "to": [-90.2, 29.2], "height": 0.62, "material": "brick.pale", "thickness": 0.24},
+    {"id": "garden-path-west-2", "type": "slab", "area": [-97.85, 29.1, -96.75, 33], "top": 0.02, "thickness": 0.1, "material": "paving"},
+    {"id": "garden-wall-west-3a", "type": "wall", "from": [-117.4, 29.2], "to": [-109.1, 29.2], "height": 0.62, "material": "brick.pale", "thickness": 0.24},
+    {"id": "garden-wall-west-3b", "type": "wall", "from": [-107.9, 29.2], "to": [-101.5, 29.2], "height": 0.62, "material": "brick.pale", "thickness": 0.24},
+    {"id": "garden-path-west-3", "type": "slab", "area": [-109.05, 29.1, -107.95, 33], "top": 0.02, "thickness": 0.1, "material": "paving"},
+    {"id": "south-front-west", "type": "wall", "from": [-101.35, 29.3], "to": [-101.35, 33.4], "height": 0.9, "material": "wood.fence", "thickness": 0.08},
+    {"id": "grass-west-corner", "type": "grass", "area": [-117.3, 29.5, -90.3, 33.3], "top": 0, "density": 55, "height": 0.05, "holes": []}
+  ],
+  "objects": [
+    {"id": "green-s1", "prefab": "house.blue", "position": [-96, 0, 37]},
+    {"id": "green-s1-chimney", "prefab": "chimney", "position": [-93.6, 7.1, 37]},
+    {"id": "green-s2", "prefab": "house.brown", "position": [-107, 0, 37]},
+    {"id": "green-s2-chimney", "prefab": "chimney", "position": [-104.3, 7.1, 37]},
+    {"id": "gate-west-2", "prefab": "garden.gate", "position": [-97.88, 0, 29.2], "rotation": -100},
+    {"id": "gate-west-3", "prefab": "garden.gate", "position": [-109.08, 0, 29.2], "rotation": -100},
+    {"id": "west-plant-11", "prefab": "flowers.tall", "position": [-100, -0.01, 30.2], "rotation": 310},
+    {"id": "west-plant-12", "prefab": "periwinkle", "position": [-94, -0.01, 30.2], "rotation": 17},
+    {"id": "west-plant-13", "prefab": "shrub.wild", "position": [-91.6, -0.01, 32.4], "rotation": 84},
+    {"id": "west-plant-14", "prefab": "fern.large", "position": [-116, -0.01, 30.4], "rotation": 151},
+    {"id": "west-plant-15", "prefab": "flowers.tall", "position": [-112, -0.01, 30.2], "rotation": 218},
+    {"id": "west-plant-16", "prefab": "fern.large", "position": [-105, -0.01, 30.2], "rotation": 285},
+    {"id": "west-plant-17", "prefab": "periwinkle", "position": [-103, -0.01, 32.6], "rotation": 352}
+  ]
+}

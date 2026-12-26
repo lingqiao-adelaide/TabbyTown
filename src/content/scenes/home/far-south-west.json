@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {"id": "far-west-5-roof", "type": "roof", "area": [-97.38, 50.48, -89.62, 59.52], "base": 5.8, "height": 2.4, "ridge": "z", "material": "roof.slate", "gableMaterial": "brick.red"},
+    {"id": "far-west-6-roof", "type": "roof", "area": [-79.88, 50.48, -72.12, 59.52], "base": 5.8, "height": 2.4, "ridge": "z", "material": "roof.tiles", "gableMaterial": "brick.pale"},
+    {"id": "far-west-7-roof", "type": "roof", "area": [-68.02, 53.12, -59.98, 60.88], "base": 5.8, "height": 2.4, "ridge": "x", "material": "roof.clay", "gableMaterial": "plaster.cream"},
+    {"id": "far-west-8-roof", "type": "roof", "area": [-54.02, 53.12, -45.98, 60.88], "base": 5.8, "height": 2.4, "ridge": "x", "material": "roof.slate", "gableMaterial": "plaster.blue"}
+  ],
+  "objects": [
+    {"id": "far-west-5", "prefab": "house.red", "position": [-93.5, 0, 55], "rotation": -90},
+    {"id": "far-west-6", "prefab": "house.pale", "position": [-76, 0, 55], "rotation": 90},
+    {"id": "far-west-7", "prefab": "house.cream", "position": [-64, 0, 57]},
+    {"id": "far-west-8", "prefab": "house.blue", "position": [-50, 0, 57]}
+  ]
+}

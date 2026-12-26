@@ -1,0 +1,18 @@
+{
+  "structures": [
+    {"id": "far-5-roof", "type": "roof", "area": [18.62, 50.48, 26.38, 59.52], "base": 5.8, "height": 2.4, "ridge": "z", "material": "roof.slate", "gableMaterial": "brick.brown"},
+    {"id": "far-6-roof", "type": "roof", "area": [36.12, 49.98, 43.88, 58.02], "base": 5.8, "height": 2.4, "ridge": "z", "material": "roof.tiles", "gableMaterial": "plaster.cream"},
+    {"id": "far-7-roof", "type": "roof", "area": [-24.02, 51.12, -15.98, 58.88], "base": 5.8, "height": 2.4, "ridge": "x", "material": "roof.clay", "gableMaterial": "plaster.rose"},
+    {"id": "far-8-roof", "type": "roof", "area": [-10.52, 51.12, -1.48, 58.88], "base": 5.8, "height": 2.4, "ridge": "x", "material": "roof.slate", "gableMaterial": "brick.pale"},
+    {"id": "far-9-roof", "type": "roof", "area": [3.98, 51.12, 12.02, 58.88], "base": 5.8, "height": 2.4, "ridge": "x", "material": "roof.tiles", "gableMaterial": "plaster.blue"},
+    {"id": "far-10-roof", "type": "roof", "area": [-37.52, 51.12, -28.48, 58.88], "base": 5.8, "height": 2.4, "ridge": "x", "material": "roof.clay", "gableMaterial": "brick.red"}
+  ],
+  "objects": [
+    {"id": "far-5", "prefab": "house.brown", "position": [22.5, 0, 55], "rotation": -90},
+    {"id": "far-6", "prefab": "house.cream", "position": [40, 0, 54], "rotation": 90},
+    {"id": "far-7", "prefab": "house.rose", "position": [-20, 0, 55]},
+    {"id": "far-8", "prefab": "house.pale", "position": [-6, 0, 55]},
+    {"id": "far-9", "prefab": "house.blue", "position": [8, 0, 55]},
+    {"id": "far-10", "prefab": "house.red", "position": [-33, 0, 55]}
+  ]
+}

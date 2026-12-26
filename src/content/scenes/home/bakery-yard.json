@@ -1,0 +1,29 @@
+{
+  "structures": [
+    {"id": "old-bakery-roof", "type": "roof", "area": [37.98, -27.88, 46.42000000000001, -20.12], "base": 6.4, "height": 2.4, "ridge": "x", "material": "roof.clay", "gableMaterial": "brick.red"},
+    {"id": "bakery-side-1", "type": "hedge", "from": [36.4, -20.95], "to": [38.05, -20.95], "height": 2.6, "thickness": 0.7},
+    {"id": "bakery-side-2", "type": "hedge", "from": [46.35, -20.95], "to": [48.0, -20.95], "height": 2.6, "thickness": 0.7},
+    {"id": "bakery-cobbles", "type": "slab", "area": [36.8, -20.6, 47.9, -11.5], "top": 0.03, "thickness": 0.15, "material": "cobbles"},
+    {"id": "bakery-fence-1", "type": "wall", "from": [36.75, -11.5], "to": [38.85, -11.5], "height": 1.0, "material": "wood.fence", "thickness": 0.08},
+    {"id": "bakery-fence-2", "type": "wall", "from": [39.949999999999996, -11.5], "to": [47.9, -11.5], "height": 1.0, "material": "wood.fence", "thickness": 0.08},
+    {"id": "bakery-fence-3", "type": "wall", "from": [47.9, -11.5], "to": [47.9, -16.55], "height": 1.0, "material": "wood.fence", "thickness": 0.08}
+  ],
+  "objects": [
+    {"id": "old-bakery", "prefab": "shop.oven", "position": [42.2, 0, -24], "rotation": 180},
+    {"id": "old-bakery-chimney", "prefab": "chimney", "position": [44.72, 7.7, -24]},
+    {"id": "bakery-gate", "prefab": "garden.gate", "position": [38.85, 0.03, -11.5], "rotation": 100},
+    {"id": "bakery-warning", "prefab": "sign.dog", "position": [40.55, 0.62, -11.46]},
+    {"id": "old-bakery-flap-1", "prefab": "flap.door", "position": [42.2, 0.03, -20.4], "rotation": 180},
+    {"id": "bakery-kennel", "prefab": "kennel", "position": [46.95, 0.03, -17.5], "rotation": 90},
+    {"id": "bakery-anchor", "prefab": "chain.anchor", "position": [42.2, 0.03, -16.2], "rotation": 40},
+    {"id": "bakery-barrel-1", "prefab": "barrel", "position": [39.3, 0.03, -18.9]},
+    {"id": "bakery-barrel-2", "prefab": "barrel", "position": [39.85, 0.03, -18.45], "rotation": 40},
+    {"id": "bakery-crate-1", "prefab": "crate.wooden", "position": [45.05, 0.03, -13.4], "rotation": 12},
+    {"id": "bakery-crate-2", "prefab": "crate.wooden", "position": [45.05, 0.39, -13.4], "rotation": 6},
+    {"id": "bakery-sacks", "prefab": "sacks", "position": [44.7, 0.03, -20.05], "rotation": 180},
+    {"id": "bakery-trough", "prefab": "trough", "position": [37.3, 0.03, -15.4], "rotation": 90},
+    {"id": "bakery-lamp", "prefab": "lamp.street", "position": [47.3, 0, -12.1]},
+    {"id": "bakery-pot-1", "prefab": "pot.clay", "position": [37.4, 0.03, -19.8]},
+    {"id": "bakery-pot-plant", "prefab": "flowers.tall", "position": [37.4, 0.2, -19.8]}
+  ]
+}

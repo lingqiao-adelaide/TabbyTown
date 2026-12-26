@@ -1,0 +1,15 @@
+{
+  "structures": [
+    {"id": "pavement-ln", "type": "slab", "area": [26, -24, 28, 18], "top": 0, "thickness": 0.3, "material": "stone"},
+    {"id": "pavement-le", "type": "slab", "area": [34, -24, 36, 18], "top": 0, "thickness": 0.3, "material": "stone"},
+    {"id": "edge-11", "type": "hedge", "from": [34, -23.4], "to": [36.6, -23.4], "height": 2.6, "thickness": 0.7}
+  ],
+  "objects": [
+    {"id": "lamp-9", "prefab": "lamp.street", "position": [27.6, 0, 8]},
+    {"id": "lamp-11", "prefab": "lamp.street", "position": [34.5, 0, -3]},
+    {"id": "lane-sign", "prefab": "sign.lane", "position": [27.75, 0, 17.3], "rotation": 90},
+    {"id": "cabinet", "prefab": "cabinet.electric", "position": [34.35, 0, 17], "rotation": -90},
+    {"id": "crossing-2", "prefab": "crossing", "position": [31, -0.12, 15.5], "rotation": 90},
+    {"id": "lane-dashes-2", "prefab": "road.dashes", "position": [31, -0.12, 2], "rotation": 90}
+  ]
+}

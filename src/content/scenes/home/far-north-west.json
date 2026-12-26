@@ -1,0 +1,10 @@
+{
+  "structures": [
+    {"id": "far-west-3-roof", "type": "roof", "area": [-97.38, -36.02, -89.62, -27.98], "base": 5.8, "height": 2.4, "ridge": "z", "material": "roof.tiles", "gableMaterial": "plaster.blue"},
+    {"id": "far-west-4-roof", "type": "roof", "area": [-80.38, -36.52, -72.62, -27.48], "base": 5.8, "height": 2.4, "ridge": "z", "material": "roof.clay", "gableMaterial": "brick.brown"}
+  ],
+  "objects": [
+    {"id": "far-west-3", "prefab": "house.blue", "position": [-93.5, 0, -32], "rotation": -90},
+    {"id": "far-west-4", "prefab": "house.brown", "position": [-76.5, 0, -32], "rotation": 90}
+  ]
+}

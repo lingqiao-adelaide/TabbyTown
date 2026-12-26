@@ -1,0 +1,28 @@
+{
+  "structures": [
+    {"id": "grass-cottage", "type": "grass", "area": [-43, 12.2, -31.2, 17.7], "top": 0, "density": 60, "height": 0.05, "holes": [[-38.5, 12, -37.3, 18]]},
+    {"id": "cottage-1-roof", "type": "roof", "area": [-41.02, 5.62, -32.98, 12.38], "base": 3, "height": 2.6, "ridge": "x", "material": "roof.slate", "gableMaterial": "sandstone"},
+    {"id": "edge-25", "type": "hedge", "from": [-43.6, -4], "to": [-43.6, 17.7], "height": 2.6, "thickness": 0.7},
+    {"id": "edge-26", "type": "hedge", "from": [-43.6, 9], "to": [-41, 9], "height": 2.6, "thickness": 0.7},
+    {"id": "edge-27", "type": "hedge", "from": [-33, 9], "to": [-31, 9], "height": 2.6, "thickness": 0.7},
+    {"id": "garden-wall-3a", "type": "wall", "from": [-43.2, 17.85], "to": [-38.7, 17.85], "height": 0.62, "material": "brick.pale", "thickness": 0.24},
+    {"id": "garden-wall-3b", "type": "wall", "from": [-37.5, 17.85], "to": [-31.3, 17.85], "height": 0.62, "material": "brick.pale", "thickness": 0.24},
+    {"id": "garden-path-3", "type": "slab", "area": [-38.65, 12.3, -37.550000000000004, 18], "top": 0.02, "thickness": 0.1, "material": "paving"},
+    {"id": "edge-west-1", "type": "hedge", "from": [-44, -4], "to": [-31.2, -4], "height": 2.6, "thickness": 0.7},
+    {"id": "edge-west-2", "type": "hedge", "from": [-44, -8.35], "to": [-31.2, -8.35], "height": 2.6, "thickness": 0.7},
+    {"id": "edge-west-3", "type": "hedge", "from": [-43.9, -13], "to": [-43.9, -8.35], "height": 2.6, "thickness": 0.7},
+    {"id": "rose-cottage-fence-east", "type": "wall", "from": [-44, -3.96], "to": [-44, 3.8], "height": 1.5, "material": "wood.fence", "thickness": 0.08}
+  ],
+  "objects": [
+    {"id": "cottage-1", "prefab": "cottage", "position": [-37, 0, 9], "rotation": 180},
+    {"id": "cottage-1-chimney", "prefab": "chimney", "position": [-34.6, 4.5, 9]},
+    {"id": "gate-3", "prefab": "garden.gate", "position": [-38.68, 0, 17.85], "rotation": 100},
+    {"id": "town-plant-10", "prefab": "fern.large", "position": [-42.4, -0.01, 16.8], "rotation": 243},
+    {"id": "town-plant-11", "prefab": "flowers.tall", "position": [-40.4, -0.01, 16.9], "rotation": 310},
+    {"id": "town-plant-12", "prefab": "periwinkle", "position": [-35.4, -0.01, 17], "rotation": 17},
+    {"id": "town-plant-13", "prefab": "shrub.wild", "position": [-33, -0.01, 16.6], "rotation": 84},
+    {"id": "town-plant-14", "prefab": "flowers.low", "position": [-40.6, -0.01, 12.8], "rotation": 151},
+    {"id": "town-plant-15", "prefab": "flowers.tall", "position": [-33.8, -0.01, 12.7], "rotation": 218},
+    {"id": "find-9", "prefab": "toy-mouse", "position": [-35.6, 0.02, 14.4], "rotation": 64}
+  ]
+}

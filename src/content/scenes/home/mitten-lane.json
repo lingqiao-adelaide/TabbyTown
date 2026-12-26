@@ -1,0 +1,20 @@
+{
+  "structures": [
+    {"id": "pavement-west-en", "type": "slab", "area": [-82, -24, -80, 18], "top": 0, "thickness": 0.3, "material": "stone"},
+    {"id": "pavement-west-wn", "type": "slab", "area": [-90, -24, -88, 18], "top": 0, "thickness": 0.3, "material": "stone"},
+    {"id": "edge-west-10", "type": "hedge", "from": [-90.4, -23.4], "to": [-88, -23.4], "height": 2.6, "thickness": 0.7}
+  ],
+  "objects": [
+    {"id": "barrier-mn1", "prefab": "barrier.roadworks", "position": [-86.9, -0.12, -23.2]},
+    {"id": "barrier-mn2", "prefab": "barrier.roadworks", "position": [-84.95, -0.12, -23.13]},
+    {"id": "barrier-mn3", "prefab": "barrier.roadworks", "position": [-83.0, -0.12, -23.06]},
+    {"id": "lamp-west-7", "prefab": "lamp.street", "position": [-88.4, 0, 4]},
+    {"id": "lamp-west-9", "prefab": "lamp.street", "position": [-88.4, 0, -18]},
+    {"id": "car-west-4", "prefab": "car.covered", "position": [-83.1, -0.12, 0]},
+    {"id": "car-west-5", "prefab": "car.covered", "position": [-86.9, -0.12, -12], "rotation": 180},
+    {"id": "crossing-w2", "prefab": "crossing", "position": [-85, -0.12, 15.5], "rotation": 90},
+    {"id": "lane-dashes-west-1", "prefab": "road.dashes", "position": [-85, -0.12, -14], "rotation": 90},
+    {"id": "lane-dashes-west-2", "prefab": "road.dashes", "position": [-85, -0.12, 2], "rotation": 90},
+    {"id": "sign-mitten", "prefab": "sign.mitten", "position": [-81.7, 0, 16.6], "rotation": 90}
+  ]
+}

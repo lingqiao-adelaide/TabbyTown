@@ -1,0 +1,31 @@
+{
+  "structures": [
+    {"id": "mitten-n1-roof", "type": "roof", "area": [-56.52, -19.38, -47.48, -11.62], "base": 5.8, "height": 2.4, "ridge": "x", "material": "roof.clay", "gableMaterial": "brick.pale"},
+    {"id": "mitten-n2-roof", "type": "roof", "area": [-66.02, -19.38, -57.98, -11.62], "base": 5.8, "height": 2.4, "ridge": "x", "material": "roof.slate", "gableMaterial": "plaster.cream"},
+    {"id": "mitten-n3-roof", "type": "roof", "area": [-77.02, -19.38, -67.98, -11.62], "base": 5.8, "height": 2.4, "ridge": "x", "material": "roof.tiles", "gableMaterial": "brick.red"},
+    {"id": "edge-west-4", "type": "hedge", "from": [-47.5, -13], "to": [-43.9, -13], "height": 2.6, "thickness": 0.7},
+    {"id": "edge-west-5", "type": "hedge", "from": [-58, -13], "to": [-56.5, -13], "height": 2.6, "thickness": 0.7},
+    {"id": "edge-west-6", "type": "hedge", "from": [-68, -13], "to": [-66, -13], "height": 2.6, "thickness": 0.7},
+    {"id": "edge-west-7", "type": "hedge", "from": [-79.7, -13], "to": [-77, -13], "height": 2.6, "thickness": 0.7},
+    {"id": "edge-west-8", "type": "hedge", "from": [-79.7, -23.4], "to": [-79.7, -13], "height": 2.6, "thickness": 0.7},
+    {"id": "edge-west-9", "type": "hedge", "from": [-82, -23.4], "to": [-79.7, -23.4], "height": 2.6, "thickness": 0.7},
+    {"id": "grass-west-north", "type": "grass", "area": [-79.3, -11.9, -44.4, -8.8], "top": 0, "density": 55, "height": 0.05, "holes": []}
+  ],
+  "objects": [
+    {"id": "mitten-n1", "prefab": "house.pale", "position": [-52, 0, -15.5], "rotation": 180},
+    {"id": "mitten-n1-chimney", "prefab": "chimney", "position": [-49.3, 7.1, -15.5]},
+    {"id": "mitten-n2", "prefab": "house.cream", "position": [-62, 0, -15.5], "rotation": 180},
+    {"id": "mitten-n2-chimney", "prefab": "chimney", "position": [-59.6, 7.1, -15.5]},
+    {"id": "mitten-n3", "prefab": "house.red", "position": [-72.5, 0, -15.5], "rotation": 180},
+    {"id": "mitten-n3-chimney", "prefab": "chimney", "position": [-69.8, 7.1, -15.5]},
+    {"id": "lamp-west-8", "prefab": "lamp.street", "position": [-81.6, 0, -8.8]},
+    {"id": "lamp-west-11", "prefab": "lamp.street", "position": [-60, 0, -8.4]},
+    {"id": "west-plant-1", "prefab": "fern.large", "position": [-46, -0.01, -9.4]},
+    {"id": "west-plant-2", "prefab": "flowers.tall", "position": [-55, -0.01, -9.6], "rotation": 67},
+    {"id": "west-plant-3", "prefab": "shrub.wild", "position": [-60.6, -0.01, -10], "rotation": 134},
+    {"id": "west-plant-4", "prefab": "periwinkle", "position": [-67, -0.01, -9.6], "rotation": 201},
+    {"id": "west-plant-5", "prefab": "fern.large", "position": [-75, -0.01, -9.6], "rotation": 268},
+    {"id": "west-plant-6", "prefab": "shrub.wild", "position": [-78.6, -0.01, -11], "rotation": 335},
+    {"id": "find-west-6", "prefab": "toy-mouse", "position": [-76.6, 0.02, -9.4], "rotation": 265}
+  ]
+}

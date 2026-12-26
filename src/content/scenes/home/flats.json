@@ -1,0 +1,18 @@
+{
+  "structures": [
+    {"id": "pavement-les", "type": "slab", "area": [34, 29, 36.2, 46], "top": 0, "thickness": 0.3, "material": "stone"},
+    {"id": "flats-1-roof", "type": "roof", "area": [36.98, 28.720000000000002, 52.02, 38.480000000000004], "base": 12, "height": 2.8, "ridge": "x", "material": "roof.slate", "gableMaterial": "brick.brown"},
+    {"id": "edge-16", "type": "hedge", "from": [52, 33], "to": [54.6, 33], "height": 2.6, "thickness": 0.7},
+    {"id": "edge-18", "type": "hedge", "from": [36.6, 31], "to": [36.6, 46], "height": 2.6, "thickness": 0.7},
+    {"id": "edge-19", "type": "hedge", "from": [34, 45.8], "to": [36.6, 45.8], "height": 2.6, "thickness": 0.7}
+  ],
+  "objects": [
+    {"id": "flats-1", "prefab": "flats", "position": [44.5, 0, 33.6]},
+    {"id": "flats-1-chimney", "prefab": "chimney", "position": [49.0, 13.7, 33.6]},
+    {"id": "fruit-1", "prefab": "fruit-stand", "position": [40.2, 0, 28.66], "rotation": 180},
+    {"id": "fruit-2", "prefab": "fruit-stand", "position": [42.0, 0, 28.66], "rotation": 180},
+    {"id": "fruit-3", "prefab": "fruit-stand", "position": [47.4, 0, 28.66], "rotation": 180},
+    {"id": "crates-green-1", "prefab": "crate.wooden", "position": [49.2, 0, 28.7], "rotation": 10},
+    {"id": "crates-green-2", "prefab": "crate.wooden", "position": [49.2, 0.36, 28.7], "rotation": 16}
+  ]
+}

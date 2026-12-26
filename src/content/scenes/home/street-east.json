@@ -1,0 +1,27 @@
+{
+  "structures": [
+    {"id": "pavement-near2", "type": "slab", "area": [34, 18, 71, 20], "top": 0, "thickness": 0.3, "material": "stone"},
+    {"id": "pavement-far2", "type": "slab", "area": [34, 27, 71, 29], "top": 0, "thickness": 0.3, "material": "stone"}
+  ],
+  "objects": [
+    {"id": "lamp-2", "prefab": "lamp.street", "position": [17, 0, 19.6]},
+    {"id": "lamp-6", "prefab": "lamp.street", "position": [38.5, 0, 19.6]},
+    {"id": "lamp-7", "prefab": "lamp.street", "position": [52, 0, 27.4]},
+    {"id": "lamp-8", "prefab": "lamp.street", "position": [66, 0, 19.6]},
+    {"id": "car-4", "prefab": "car.covered", "position": [48, -0.12, 20.95], "rotation": 90},
+    {"id": "street-tree-7", "prefab": "tree.street", "position": [45, 0, 19.45], "rotation": 60},
+    {"id": "tree-pit-7", "prefab": "tree.pit", "position": [45, 0, 19.45]},
+    {"id": "street-tree-8", "prefab": "tree.street", "position": [58, 0, 19.45], "rotation": 170},
+    {"id": "tree-pit-8", "prefab": "tree.pit", "position": [58, 0, 19.45]},
+    {"id": "postbox", "prefab": "postbox", "position": [19.6, 0, 19.55], "rotation": 180},
+    {"id": "street-sign", "prefab": "sign.street", "position": [26.4, 0, 19.7]},
+    {"id": "crossing-1", "prefab": "crossing", "position": [24.6, -0.12, 23.5]},
+    {"id": "crossing-3", "prefab": "crossing", "position": [37.5, -0.12, 23.5]},
+    {"id": "dashes-6", "prefab": "road.dashes", "position": [44, -0.12, 23.5]},
+    {"id": "dashes-7", "prefab": "road.dashes", "position": [60, -0.12, 23.5]},
+    {"id": "bollard-1", "prefab": "bollard", "position": [27.6, 0, 18.15]},
+    {"id": "bollard-2", "prefab": "bollard", "position": [27.6, 0, 19.6]},
+    {"id": "bollard-3", "prefab": "bollard", "position": [34.4, 0, 18.15]},
+    {"id": "road-end-e", "prefab": "road.grid", "position": [70.6, -0.12, 23.5], "rotation": 90}
+  ]
+}

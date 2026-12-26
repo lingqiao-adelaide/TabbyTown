@@ -1,0 +1,19 @@
+{
+  "structures": [
+    {"id": "library-1-roof", "type": "roof", "area": [54.48, 30.62, 69.52, 40.38], "base": 5.8, "height": 3.2, "ridge": "x", "material": "roof.slate", "gableMaterial": "sandstone"},
+    {"id": "edge-15", "type": "hedge", "from": [70.8, 27], "to": [70.8, 33], "height": 2.6, "thickness": 0.7},
+    {"id": "edge-17", "type": "hedge", "from": [69.4, 33], "to": [70.8, 33], "height": 2.6, "thickness": 0.7}
+  ],
+  "objects": [
+    {"id": "library-1", "prefab": "library", "position": [62, 0, 35.5]},
+    {"id": "bench-library-1", "prefab": "bench.park", "position": [55.84, 0, 30.3], "rotation": 180},
+    {"id": "bench-library-2", "prefab": "bench.park", "position": [65.84, 0, 30.3], "rotation": 180},
+    {"id": "lib-planter-1", "prefab": "planter.long", "position": [59, 0, 30.4]},
+    {"id": "lib-planter-2", "prefab": "planter.long", "position": [64.6, 0, 30.4]},
+    {"id": "lib-plant-1", "prefab": "shrub.wild", "position": [59, 0.36, 30.4]},
+    {"id": "lib-plant-2", "prefab": "shrub.wild", "position": [64.6, 0.36, 30.4], "rotation": 120},
+    {"id": "find-5", "prefab": "button", "position": [55.2, 0.52, 30.2], "rotation": 212},
+    {"id": "find-15", "prefab": "ball.yarn", "position": [66.4, 0.02, 31.4], "rotation": 22},
+    {"id": "library-flap-1", "prefab": "flap.door", "position": [60.75, 0.22, 30.92]}
+  ]
+}
